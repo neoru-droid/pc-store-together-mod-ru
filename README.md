@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/pc-store-together/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
+
+# PC Store Together - Mod Menu & Cheat Engine Table (.CT)
+
+StoreOS mod menu, .CT table v1.0, and $250,000 starter save (level 28): all repair skills, instant dust and virus cleanup, and 30 C cooling.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- +$10,000 and +$100,000 cash, +5,000 reputation, all repair skills unlocked, and rent payoff
+- Instant workbench dust and virus removal, 30 C stress-test cooling, and sprint speed boost
+- Starter save with $250,000 budget (reputation level 28) and Cheat Engine .CT table v1.0
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [1/67](https://www.virustotal.com/gui/file/f53907d1a8c59c8c2e41066153a427595b11f3203a9ba6769feaf2670ee3c50c) (`PCStoreTogether-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/pc-store-together/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # PC Store Together - Мод-меню StoreOS и таблица Cheat Engine (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/pc-store-together/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)**
