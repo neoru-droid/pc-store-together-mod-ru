@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `PCStoreTogether-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [1/67](https://www.virustotal.com/gui/file/f53907d1a8c59c8c2e41066153a427595b11f3203a9ba6769feaf2670ee3c50c) (`PCStoreTogether-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/67](https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5797375888d5e5a3ed5731d7be676566b923b2d1) (`PCStoreTogether-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/pc-store-together/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -64,7 +64,7 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/f53907d1a8c59c8c2e4106615
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте архив и запустите `PCStoreTogether-Trainer-Setup.exe` -> «Установить мод-меню».
+1. **Windows:** закройте игру, распакуйте архив и запустите `PCStoreTogether-Trainer.bat (0 .exe)` -> «Установить мод-меню».
 2. **Steam Deck / Linux:** выполните `sh install-steamdeck.sh`.
 3. **Откат:** нажмите «Удалить мод-меню» в установщике (или `sh install-steamdeck.sh --uninstall`).
 
