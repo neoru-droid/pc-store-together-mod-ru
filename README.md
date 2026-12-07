@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/pc-store-together/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/pc-store-together/)
 
 # PC Store Together - Mod Menu & Cheat Engine Table (.CT)
 
 StoreOS mod menu, .CT table v1.0, and $250,000 starter save (level 28): all repair skills, instant dust and virus cleanup, and 30 C cooling.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/pc-store-together/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/pc-store-together-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `PCStoreTogether-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `PCStoreTogether-Trainer.bat`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/67](https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5797375888d5e5a3ed5731d7be676566b923b2d1) (`PCStoreTogether-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/pc-store-together/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/pc-store-together/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,14 +37,17 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5
 
 # PC Store Together - Мод-меню StoreOS и таблица Cheat Engine (v1.0)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/pc-store-together/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)**
-
 Мод-меню StoreOS на русском, стартовое сохранение карьеры на 250 000 $ и таблица Cheat Engine для **PC Store Together** (сборка `26903133`, Windows и Steam Deck).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/pc-store-together/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/pc-store-together-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/pc-store-together-mod-ru/releases/download/v1.0.0/PCStoreTogether-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/pc-store-together-mod-ru/releases)
-- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)**
-- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/pc-store-together/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/pc-store-together-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![PC Store Together - Обложка](docs/screenshots/cover_wide.png)
 
@@ -64,7 +70,7 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте архив и запустите `PCStoreTogether-Trainer.bat (0 .exe)` -> «Установить мод-меню».
+1. **Windows:** закройте игру, распакуйте архив и запустите `PCStoreTogether-Trainer.bat` -> «Установить мод-меню».
 2. **Steam Deck / Linux:** выполните `sh install-steamdeck.sh`.
 3. **Откат:** нажмите «Удалить мод-меню» в установщике (или `sh install-steamdeck.sh --uninstall`).
 
