@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/pc-store-together/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/pc-store-together/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)
 
 # PC Store Together - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # PC Store Together - Мод-меню StoreOS и таблица Cheat Engine (v1.0)
 
@@ -41,7 +41,7 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/pc-store-together-mod-ru/releases/download/v1.0.0/PCStoreTogether-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/pc-store-together-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b)**
-- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 
 ![PC Store Together - Обложка](docs/screenshots/cover_wide.png)
 
